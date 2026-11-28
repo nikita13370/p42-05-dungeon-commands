@@ -163,7 +163,7 @@ y = 9   ##########
 |---|---|---|
 | 1. Команда rest |game.cs, Actions.cs, Commands.cs |добавил команду rest, метод Rest(Game game), восстановление 2 HP и описание команды в help |
 | 2. Команда monsters |Game.cs, Actions.cs, Commands.cs |добавил команду monsters, метод MonstersText(Game game), вывод живых монстров с координатами и HP, описание команды в help |
-| 3. Команда sell N | | |
+| 3. Команда sell N |Game.cs, Actions.cs, Commands.cs |добавил команду sell, метод Sell(Game game, int number), продажу предметов за половину цены и запрет продажи ключа |
 
 ## Как выполнить
 
