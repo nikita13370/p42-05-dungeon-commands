@@ -87,12 +87,20 @@ public static class Actions
     }
 
     // Покупка товара номер number. Покупать можно, только стоя на клетке торговца.
-    public static string Buy(Game game, int number)
+   public static string Buy(Game game, int number)
     {
         Player player = game.Player;
         if (!game.Map.IsShop(player.X, player.Y))
             return "Торговца здесь нет. Он стоит на клетке $.";
 
         return game.Shop.Buy(player, number);
+    }
+
+    public static string Rest(Game game)
+    {
+        Player player = game.Player;
+        player.Heal(2);
+
+        return "Вы отдохнули. Здоровье: " + player.Health + ".";
     }
 }
