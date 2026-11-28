@@ -103,4 +103,25 @@ public static class Actions
 
         return "Вы отдохнули. Здоровье: " + player.Health + ".";
     }
+
+    public static string MonstersText(Game game)
+    {
+        string result = "";
+
+        foreach (Monster monster in game.Monsters)
+        {
+            if (!monster.IsAlive)
+                continue;
+
+            if (result != "")
+                result += "; ";
+
+            result += monster.Name + " (" + monster.X + ", " + monster.Y + ") " + monster.Health + " HP";
+        }
+
+        if (result == "")
+            return "Монстров не осталось.";
+
+        return "Монстры: " + result + ".";
+    }
 }
